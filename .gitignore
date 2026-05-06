@@ -1,0 +1,8 @@
+.idea/
+__pycache__/
+*.pyc
+pyCUDA/
+venv/
+.env
+.DS_Store
+null
